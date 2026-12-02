@@ -1,0 +1,779 @@
+# Draft translation for review by a native speaker. Admin screens stay in English.
+msgid ""
+msgstr ""
+"Project-Id-Version: CSA Projects 1.0.0\n"
+"Language: rn_BI\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Plural-Forms: nplurals=2; plural=(n != 1);\n"
+"X-Domain: csa-projects\n"
+
+#: includes/admin.php:122 includes/directory.php:24 includes/fields.php:62
+#: includes/import.php:533 includes/single.php:117
+msgid "Lead organisation"
+msgstr "Ishirahamwe rirongoye"
+
+#: includes/admin.php:123 includes/fields.php:85 includes/single.php:135
+msgid "Where"
+msgstr "Hehe"
+
+#: includes/admin.php:139 includes/single.php:67 includes/vocab.php:91
+msgid "Led from Africa"
+msgstr "Urongowe kuva muri Afurika"
+
+#: includes/admin.php:159 includes/admin.php:182 includes/directory.php:243
+#: includes/single.php:64
+msgid "Imported"
+msgstr "Wavanywe ahandi"
+
+#. translators: %s: project name
+#: includes/admin.php:264
+msgid "About your project: %s"
+msgstr "Ku bijanye n’umugambi wanyu: %s"
+
+#. translators: 1: person's name, 2: project name
+#: includes/admin.php:267
+msgid ""
+"Hello %1$s,\n"
+"\n"
+"Thank you for submitting %2$s. We are not able to list it on the Africa Citizen Science Project Platform."
+msgstr ""
+"Mwaramutse %1$s,\n"
+"\n"
+"Murakoze kuturungikira %2$s. Ntidushoboye kuwushira kuri Africa Citizen Science Project Platform."
+
+#: includes/admin.php:270
+msgid "You are welcome to reply to this email."
+msgstr "Murashobora kwishura iyi mesaje."
+
+#: includes/directory.php:16
+msgid "Country"
+msgstr "Igihugu"
+
+#: includes/directory.php:17
+msgid "Topic"
+msgstr "Ikiyago"
+
+#: includes/directory.php:18 includes/fields.php:28
+msgid "Status"
+msgstr "Uko uhagaze"
+
+#: includes/directory.php:19 includes/fields.php:45 includes/single.php:139
+msgid "What volunteers do"
+msgstr "Ivyo abitanga bakora"
+
+#: includes/directory.php:20 includes/i18n.php:104
+msgid "Language"
+msgstr "Ururimi"
+
+#: includes/directory.php:21
+msgid "Technology"
+msgstr "Ubuhinga"
+
+#: includes/directory.php:22 includes/fields.php:52 includes/single.php:158
+msgid "Difficulty"
+msgstr "Ingorane"
+
+#: includes/directory.php:23 includes/fields.php:36
+msgid "Who can take part"
+msgstr "Ni nde ashobora kwitaba"
+
+#: includes/directory.php:30
+msgid "Active first"
+msgstr "Ikiriko ikora imbere"
+
+#: includes/directory.php:31
+msgid "A to Z"
+msgstr "Kuva kuri A gushika kuri Z"
+
+#: includes/directory.php:32
+msgid "Newest on the platform"
+msgstr "Imishasha kuri uru rubuga"
+
+#: includes/directory.php:33
+msgid "Recently updated"
+msgstr "Iheruka gusubirwamwo"
+
+#: includes/directory.php:153 includes/directory.php:154
+#: includes/post-type.php:34
+msgid "Search projects"
+msgstr "Rondera imigambi"
+
+#: includes/directory.php:155
+msgid "Search"
+msgstr "Rondera"
+
+#: includes/directory.php:163
+msgid "Filters"
+msgstr "Ivyo gutoranya"
+
+#: includes/directory.php:167
+msgid "Any"
+msgstr "Ico ari co cose"
+
+#: includes/directory.php:173
+msgid "Include projects open to anyone in the world"
+msgstr "Shiramwo imigambi yugururiwe uwo ari we wese kw’isi"
+
+#: includes/directory.php:177
+msgid "Sort by"
+msgstr "Tondeka ukurikije"
+
+#: includes/directory.php:182
+msgid "Apply filters"
+msgstr "Toranya"
+
+#: includes/directory.php:184
+msgid "Clear all"
+msgstr "Kuraho vyose"
+
+#. translators: %s: number of projects
+#: includes/directory.php:192
+msgid "%s project"
+msgid_plural "%s projects"
+msgstr[0] "umugambi %s"
+msgstr[1] "imigambi %s"
+
+#: includes/directory.php:194
+msgid "Add your project"
+msgstr "Ongeramwo umugambi wanyu"
+
+#: includes/directory.php:208
+msgid ""
+"No projects match these filters. Try removing one, or search for a different"
+" word."
+msgstr ""
+"Nta mugambi uhuye n’ivyo watoranije. Kuramwo kimwe, canke urondere irindi "
+"jambo."
+
+#: includes/directory.php:255
+msgid "Anywhere in the world"
+msgstr "Aho ari ho hose kw’isi"
+
+#. translators: %d: number of further countries
+#: includes/directory.php:262
+msgid "and %d more"
+msgstr "n’ibindi %d"
+
+#: includes/directory.php:265
+msgid "Where:"
+msgstr "Hehe:"
+
+#: includes/directory.php:282
+msgid "Pages"
+msgstr "Impapuro"
+
+#: includes/directory.php:289
+msgid "Previous"
+msgstr "Iyabanje"
+
+#: includes/directory.php:303
+msgid "Next"
+msgstr "Ikurikira"
+
+#: includes/fields.php:17
+msgid "Project name"
+msgstr "Izina ry’umugambi"
+
+#: includes/fields.php:19
+msgid "Aim in one sentence"
+msgstr "Intumbero mu nteruro imwe"
+
+#: includes/fields.php:20
+msgid "What the project wants to find out or change."
+msgstr "Ico umugambi ushaka kumenya canke guhindura."
+
+#: includes/fields.php:22
+msgid "Description"
+msgstr "Insiguro"
+
+#: includes/fields.php:23
+msgid "What the project does, who runs it, and what happens to the results."
+msgstr "Ico umugambi ukora, uwuwurongoye, n’ivyo bikorwa n’inyishu zawo."
+
+#: includes/fields.php:25 includes/single.php:138
+msgid "Topics"
+msgstr "Ibiyago"
+
+#: includes/fields.php:26
+msgid "Choose up to three."
+msgstr "Hitamwo bitarenze bitatu."
+
+#: includes/fields.php:30
+msgid "Start date"
+msgstr "Itariki yo gutangura"
+
+#: includes/fields.php:32
+msgid "End date"
+msgstr "Itariki yo guheza"
+
+#: includes/fields.php:33
+msgid "Leave empty if the project is ongoing."
+msgstr "Nimusige ata kintu niba umugambi ukibandanya."
+
+#: includes/fields.php:38
+msgid "Countries where people can take part"
+msgstr "Ibihugu abantu bashobora kwitabiramwo"
+
+#: includes/fields.php:39
+msgid "Required unless anyone in the world can take part."
+msgstr "Birakenewe kiretse uwo ari we wese kw’isi ashobora kwitaba."
+
+#: includes/fields.php:41
+msgid "Place"
+msgstr "Ikibanza"
+
+#: includes/fields.php:42
+msgid "For example a city, river, lake or park."
+msgstr "Nk’igisagara, uruzi, ikiyaga canke parike."
+
+#: includes/fields.php:47 includes/single.php:103
+msgid "How to take part"
+msgstr "Ingene woshobora kwitaba"
+
+#: includes/fields.php:48
+msgid "The first steps for a new volunteer."
+msgstr "Intambwe za mbere ku mwitanzi mushasha."
+
+#: includes/fields.php:50 includes/single.php:107
+msgid "Equipment needed"
+msgstr "Ibikoresho bikenewe"
+
+#: includes/fields.php:54
+msgid "Languages volunteers can take part in"
+msgstr "Indimi abitanga bashobora gukoresha"
+
+#: includes/fields.php:56
+msgid "Other languages"
+msgstr "Izindi ndimi"
+
+#: includes/fields.php:58 includes/single.php:141
+msgid "Technology needed"
+msgstr "Ubuhinga bukenewe"
+
+#: includes/fields.php:59
+msgid "Tick everything that applies."
+msgstr "Shira akamenyetso ku vyose bijanye."
+
+#: includes/fields.php:64
+msgid "Country where the lead organisation is based"
+msgstr "Igihugu ishirahamwe rirongoye ririmwo"
+
+#: includes/fields.php:66
+msgid "Project website"
+msgstr "Urubuga rw’umugambi"
+
+#: includes/fields.php:68
+msgid "Public contact email"
+msgstr "Imeyili y’ukuvugana itangazwa"
+
+#: includes/fields.php:69
+msgid ""
+"An organisation or project address, not a personal one. It is shown on the "
+"project page."
+msgstr ""
+"Imeyili y’ishirahamwe canke y’umugambi, si iy’umuntu ku giti ciwe. "
+"Iragaragara ku rupapuro rw’umugambi."
+
+#: includes/fields.php:71
+msgid "Contact page"
+msgstr "Urupapuro rw’ukuvugana"
+
+#: includes/fields.php:72 includes/fields.php:210
+msgid ""
+"Give a website, a contact email or a contact page, so volunteers can reach "
+"you."
+msgstr ""
+"Tanga urubuga, imeyili canke urupapuro rw’ukuvugana, kugira abitanga "
+"bashobore kubashikira."
+
+#: includes/fields.php:75
+msgid "Your name"
+msgstr "Izina ryanyu"
+
+#: includes/fields.php:77
+msgid "Your email"
+msgstr "Imeyili yanyu"
+
+#: includes/fields.php:78
+msgid ""
+"Used only to tell you when the project is listed, or to ask a question about"
+" it. Never shown."
+msgstr ""
+"Ikoreshwa gusa mu kubamenyesha igihe umugambi ushizwe ku rutonde, canke mu "
+"kubabaza ikibazo kiwerekeye. Ntigaragazwa na rimwe."
+
+#: includes/fields.php:84
+msgid "The project"
+msgstr "Umugambi"
+
+#: includes/fields.php:86
+msgid "Taking part"
+msgstr "Kwitaba"
+
+#: includes/fields.php:87
+msgid "Organisation and contact"
+msgstr "Ishirahamwe n’ukuvugana"
+
+#: includes/fields.php:88
+msgid "About you (private)"
+msgstr "Ibibarora (ibanga)"
+
+#: includes/fields.php:97
+msgid "Outside Africa"
+msgstr "Hanze ya Afurika"
+
+#. translators: 1: field name, 2: number
+#: includes/fields.php:156
+msgid "%1$s: choose no more than %2$d."
+msgstr "%1$s: hitamwo ibitarenze %2$d."
+
+#. translators: %s: field name
+#: includes/fields.php:176
+msgid "%s: enter a full web address."
+msgstr "%s: andika aderesi yuzuye y’urubuga."
+
+#. translators: %s: field name
+#: includes/fields.php:183
+msgid "%s: enter a valid email address."
+msgstr "%s: andika imeyili ibereye."
+
+#. translators: 1: field name, 2: number of characters
+#: includes/fields.php:194
+msgid "%1$s: use no more than %2$d characters."
+msgstr "%1$s: nturenze indome %2$d."
+
+#. translators: %s: field name
+#: includes/fields.php:199
+msgid "%s is required."
+msgstr "%s birakenewe."
+
+#: includes/fields.php:207
+msgid ""
+"Choose at least one country, or say that anyone in the world can take part."
+msgstr ""
+"Hitamwo n’imiburiburi igihugu kimwe, canke uvuge ko uwo ari we wese kw’isi "
+"ashobora kwitaba."
+
+#: includes/fields.php:214
+msgid "The end date is before the start date."
+msgstr "Itariki yo guheza iri imbere y’itariki yo gutangura."
+
+#: includes/fields.php:309
+msgid "Type to filter the list"
+msgstr "Andika kugira utoranye mu rutonde"
+
+#: includes/fields.php:309
+msgid "Filter the list"
+msgstr "Toranya mu rutonde"
+
+#: includes/fields.php:330
+msgid "Choose…"
+msgstr "Hitamwo…"
+
+#: includes/import.php:533 includes/post-type.php:28
+msgid "Project"
+msgstr "Umugambi"
+
+#: includes/single.php:88
+msgid "Visit the project website"
+msgstr "Raba urubuga rw’umugambi"
+
+#: includes/single.php:91
+msgid "Email the project"
+msgstr "Rungikira umugambi imeyili"
+
+#: includes/single.php:93
+msgid "Contact the project"
+msgstr "Vugana n’umugambi"
+
+#: includes/single.php:99
+msgid "About the project"
+msgstr "Ibijanye n’umugambi"
+
+#: includes/single.php:140
+msgid "Languages"
+msgstr "Indimi"
+
+#. translators: %s: date
+#: includes/single.php:163
+msgid "Started %s"
+msgstr "Watanguye %s"
+
+#. translators: %s: date
+#: includes/single.php:167
+msgid "Ended %s"
+msgstr "Waheze %s"
+
+#: includes/single.php:170
+msgid "Dates"
+msgstr "Amatariki"
+
+#: includes/single.php:173
+msgid "Details"
+msgstr "Ibisobanuro"
+
+#. translators: %s: linked name of the source platform
+#: includes/single.php:186
+msgid "This entry was imported from the %s. Details may have changed since."
+msgstr ""
+"Ivyanditswe hano vyavanywe kuri %s. Hari ibishobora kuba vyarahindutse."
+
+#: includes/single.php:187
+msgid "European Citizen Science Platform"
+msgstr "Urubuga rw’i Buraya rw’ubumenyi bw’abenegihugu"
+
+#. translators: %s: licence name
+#: includes/single.php:193
+msgid "Listing text published under %s."
+msgstr "Ivyanditswe kuri uru rupapuro bisohowe hakurikijwe %s."
+
+#. translators: %s: date
+#: includes/single.php:197
+msgid "Last updated %s"
+msgstr "Iheruka gusubirwamwo %s"
+
+#: includes/single.php:199 includes/submit.php:337
+msgid "Back to all projects"
+msgstr "Subira ku migambi yose"
+
+#: includes/submit.php:86
+msgid ""
+"The form was sent too quickly. Please check your entries and send it again."
+msgstr ""
+"Urupapuro rwarungitswe vuba cane. Nimusuzume ivyo mwanditse mwongere "
+"murungike."
+
+#: includes/submit.php:89
+msgid ""
+"Too many submissions from this connection in the last hour. Please try again"
+" later."
+msgstr ""
+"Hararungitswe vyinshi cane biciye kuri iyi nzira mu isaha iheze. Nimwongere "
+"mugerageze mu nyuma."
+
+#: includes/submit.php:92
+msgid "Please confirm the statement above the button."
+msgstr "Nimwemeze ivyanditswe hejuru ya buto."
+
+#: includes/submit.php:100 includes/submit.php:104
+msgid "The image could not be used. Use a JPEG, PNG or WebP file under 5 MB."
+msgstr ""
+"Ishusho ntiyashoboye gukoreshwa. Nimukoreshe idosiye ya JPEG, PNG canke WebP"
+" iri munsi ya MB 5."
+
+#: includes/submit.php:129
+msgid "Something went wrong while saving. Please try again."
+msgstr "Hari ikitagenze neza mu kubika. Nimwongere mugerageze."
+
+#. translators: %s: project name
+#: includes/submit.php:269
+msgid "We received your project: %s"
+msgstr "Twaronse umugambi wanyu: %s"
+
+#. translators: 1: person's name, 2: project name
+#: includes/submit.php:272
+msgid ""
+"Hello %1$s,\n"
+"\n"
+"Thank you for adding %2$s to the Africa Citizen Science Project Platform. We check every entry before it appears, usually within a few days. We will write again when it is listed.\n"
+"\n"
+"Citizen Science Africa"
+msgstr ""
+"Mwaramutse %1$s,\n"
+"\n"
+"Murakoze kwongeramwo %2$s kuri Africa Citizen Science Project Platform. Turasuzuma umugambi wose imbere y’uko ugaragara, kenshi mu misi mikeya. Tuzobandikira kandi niwamara gushirwa ku rutonde.\n"
+"\n"
+"Citizen Science Africa"
+
+#. translators: %s: project name
+#: includes/submit.php:307
+msgid "Your project is now listed: %s"
+msgstr "Umugambi wanyu ubu uri ku rutonde: %s"
+
+#. translators: 1: person's name, 2: project name, 3: link
+#: includes/submit.php:310
+msgid ""
+"Hello %1$s,\n"
+"\n"
+"%2$s is now listed on the Africa Citizen Science Project Platform:\n"
+"%3$s\n"
+"\n"
+"To change anything on the page, reply to this email.\n"
+"\n"
+"Citizen Science Africa"
+msgstr ""
+"Mwaramutse %1$s,\n"
+"\n"
+"%2$s ubu uri kuri Africa Citizen Science Project Platform:\n"
+"%3$s\n"
+"\n"
+"Kugira muhindure ikintu ico ari co cose kuri uru rupapuro, nimwishure iyi mesaje.\n"
+"\n"
+"Citizen Science Africa"
+
+#: includes/submit.php:333
+msgid "Thank you"
+msgstr "Murakoze"
+
+#: includes/submit.php:334
+msgid ""
+"We received your project. We check every entry before it appears, usually "
+"within a few days, and we will email you when it is listed."
+msgstr ""
+"Twaronse umugambi wanyu. Turasuzuma umugambi wose imbere y’uko ugaragara, "
+"kenshi mu misi mikeya, kandi tuzobarungikira imeyili niwamara gushirwa ku "
+"rutonde."
+
+#: includes/submit.php:349
+msgid "Please correct the following:"
+msgstr "Nimukosore ibi bikurikira:"
+
+#: includes/submit.php:359
+msgid "Fields marked <span class=\"csap-req\">*</span> are required."
+msgstr ""
+"Ibibanza birimwo akamenyetso <span class=\"csap-req\">*</span> birakenewe."
+
+#: includes/submit.php:362
+msgid "Image (optional)"
+msgstr "Ishusho (si ngombwa)"
+
+#: includes/submit.php:363
+msgid "A photo or logo for the project page"
+msgstr "Ifoto canke ikimenyetso c’urupapuro rw’umugambi"
+
+#: includes/submit.php:364
+msgid ""
+"JPEG, PNG or WebP, under 5 MB. Only send a picture you have the right to "
+"share. Avoid pictures where people can be recognised unless they agreed."
+msgstr ""
+"JPEG, PNG canke WebP, munsi ya MB 5. Rungika gusa ishusho mufitiye "
+"uburenganzira bwo gusangiza. Mwirinde amashusho abantu bamenyekanirako "
+"atabitanzeko uruhusha."
+
+#. translators: %s: licence name, linked
+#: includes/submit.php:379
+msgid ""
+"I may share this information on behalf of the project, and I agree that it "
+"is published on the platform under %s. My name and email stay private."
+msgstr ""
+"Ndafise uburenganzira bwo gutanga aya makuru mw’izina ry’umugambi, kandi "
+"ndemera ko asohorwa kuri uru rubuga hakurikijwe %s. Izina ryanje n’imeyili "
+"yanje bigumya kuba ibanga."
+
+#: includes/submit.php:384
+msgid "Send for review"
+msgstr "Rungika kugira bisuzumwe"
+
+#: includes/vocab.php:10
+msgid "Active"
+msgstr "Uriko urakora"
+
+#: includes/vocab.php:11
+msgid "Periodically active"
+msgstr "Ukora rimwe na rimwe"
+
+#: includes/vocab.php:12
+msgid "Not yet started"
+msgstr "Ntiwaratangura"
+
+#: includes/vocab.php:13
+msgid "On hold"
+msgstr "Wahagaritswe gato"
+
+#: includes/vocab.php:14
+msgid "Completed"
+msgstr "Warangiye"
+
+#: includes/vocab.php:15
+msgid "Abandoned"
+msgstr "Wahevye"
+
+#: includes/vocab.php:21
+msgid "Global (anyone can take part)"
+msgstr "Kw’isi yose (uwo ari we wese arashobora kwitaba)"
+
+#: includes/vocab.php:22
+msgid "Continental or multi-country"
+msgstr "Umugabane canke ibihugu bitari bimwe"
+
+#: includes/vocab.php:23
+msgid "National"
+msgstr "Igihugu cose"
+
+#: includes/vocab.php:24
+msgid "Regional or provincial"
+msgstr "Akarere canke intara"
+
+#: includes/vocab.php:25
+msgid "City or town"
+msgstr "Igisagara"
+
+#: includes/vocab.php:26
+msgid "Local (neighbourhood, village, site)"
+msgstr "Hafi (ikarito, umutumba, ikibanza)"
+
+#: includes/vocab.php:32
+msgid "Easy"
+msgstr "Biroroshe"
+
+#: includes/vocab.php:33
+msgid "Medium"
+msgstr "Hagati"
+
+#: includes/vocab.php:34
+msgid "Hard"
+msgstr "Biragoye"
+
+#: includes/vocab.php:40
+msgid "Water"
+msgstr "Amazi"
+
+#: includes/vocab.php:41
+msgid "Biodiversity and wildlife"
+msgstr "Ibinyabuzima n’ibikoko vyo mw’ishamba"
+
+#: includes/vocab.php:42
+msgid "Ecology and environment"
+msgstr "Ibidukikije"
+
+#: includes/vocab.php:43
+msgid "Agriculture and food"
+msgstr "Uburimyi n’imfungurwa"
+
+#: includes/vocab.php:44
+msgid "Air quality"
+msgstr "Ubwiza bw’umwuka"
+
+#: includes/vocab.php:45
+msgid "Climate and weather"
+msgstr "Ikirere n’ibihe"
+
+#: includes/vocab.php:46
+msgid "Waste and pollution"
+msgstr "Imyanda n’ihumana"
+
+#: includes/vocab.php:47
+msgid "Oceans and coasts"
+msgstr "Ibiyaga binini n’inkengera"
+
+#: includes/vocab.php:48
+msgid "Health"
+msgstr "Amagara"
+
+#: includes/vocab.php:49
+msgid "Geography and mapping"
+msgstr "Ubumenyi bw’isi n’amakarata"
+
+#: includes/vocab.php:50
+msgid "Cities and transport"
+msgstr "Ibisagara n’ingendo"
+
+#: includes/vocab.php:51
+msgid "Energy"
+msgstr "Ingufu"
+
+#: includes/vocab.php:52
+msgid "Astronomy and space"
+msgstr "Inyenyeri n’ikirere"
+
+#: includes/vocab.php:53
+msgid "Culture, history and language"
+msgstr "Akaranga, kahise n’indimi"
+
+#: includes/vocab.php:54
+msgid "Society and economy"
+msgstr "Ibanga n’ubutunzi"
+
+#: includes/vocab.php:55
+msgid "Technology and computing"
+msgstr "Ubuhinga na mudasobwa"
+
+#: includes/vocab.php:56
+msgid "Education"
+msgstr "Inyigisho"
+
+#: includes/vocab.php:57 includes/vocab.php:75
+msgid "Other"
+msgstr "Ibindi"
+
+#: includes/vocab.php:63
+msgid "Observing and recording"
+msgstr "Kuraba no kwandika"
+
+#: includes/vocab.php:64
+msgid "Measuring"
+msgstr "Gupima"
+
+#: includes/vocab.php:65
+msgid "Collecting samples"
+msgstr "Gukoranya ivyitegererezo"
+
+#: includes/vocab.php:66
+msgid "Analysing samples"
+msgstr "Gusuzuma ivyitegererezo"
+
+#: includes/vocab.php:67
+msgid "Taking photos or recordings"
+msgstr "Gufata amafoto canke amajwi"
+
+#: includes/vocab.php:68
+msgid "Classifying or identifying"
+msgstr "Gutondeka canke kumenya"
+
+#: includes/vocab.php:69
+msgid "Transcribing or annotating"
+msgstr "Kwandukura canke gushiraho ibisobanuro"
+
+#: includes/vocab.php:70
+msgid "Analysing data"
+msgstr "Gusesengura amakuru"
+
+#: includes/vocab.php:71
+msgid "Mapping"
+msgstr "Gukora amakarata"
+
+#: includes/vocab.php:72
+msgid "Surveys and interviews"
+msgstr "Amatohoza n’ibibazo"
+
+#: includes/vocab.php:73
+msgid "Designing the project or solutions"
+msgstr "Gutegura umugambi canke inyishu"
+
+#: includes/vocab.php:74
+msgid "Outreach and sharing results"
+msgstr "Kumenyesha no gusangiza inyishu"
+
+#: includes/vocab.php:81
+msgid "No phone or computer needed"
+msgstr "Nta terefone canke mudasobwa bikenewe"
+
+#: includes/vocab.php:82
+msgid "Basic phone (SMS, USSD or calls)"
+msgstr "Terefone isanzwe (SMS, USSD canke guhamagara)"
+
+#: includes/vocab.php:83
+msgid "Smartphone"
+msgstr "Terefone ngendanwa ya kijambere"
+
+#: includes/vocab.php:84
+msgid "Computer"
+msgstr "Mudasobwa"
+
+#: includes/vocab.php:85
+msgid "Works offline"
+msgstr "Ikora ata rezo"
+
+#: includes/vocab.php:92
+msgid "Led from outside Africa"
+msgstr "Urongowe kuva hanze ya Afurika"
+
+#: includes/vocab.php:93
+msgid "Not known"
+msgstr "Ntibizwi"
+
+#: includes/vocab.php:138
+msgid "Sign language"
+msgstr "Ururimi rw’ibimenyetso"

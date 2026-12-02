@@ -1,0 +1,31 @@
+cff-version: 1.2.0
+message: "If you use this software, please cite it as below."
+title: "Africa Citizen Science Project Platform: a WordPress plugin for an open directory of citizen-science projects"
+version: 1.1.2
+date-released: 2026-12-01
+license: GPL-2.0-or-later
+repository-code: "https://github.com/[organisation]/csa-projects"
+url: "https://citizenscienceafrica.org/citizen-science-project-platform/"
+keywords: [citizen science, project directory, PPSR Core, Africa, multilingual, WordPress]
+authors:
+  - family-names: Barutwanayo
+    given-names: Johnson
+    affiliation: Citizen Science Africa
+  - family-names: Genderukuri
+    given-names: Gianni
+    affiliation: Citizen Science Africa
+  - family-names: Irisa
+    given-names: Eunice
+    affiliation: 1000001 Labs
+  - family-names: Spyker
+    given-names: Abby
+    affiliation: Northwest Media Collective
+  - family-names: Nahimana
+    given-names: Francine
+    affiliation: Citizen Science Africa
+  - family-names: Benimana
+    given-names: Citizen Heaven
+    affiliation: Citizen Science Africa
+  - family-names: Ceccaroni
+    given-names: Luigi
+    affiliation: Citizen Science Africa

@@ -1,0 +1,1183 @@
+#
+msgid ""
+msgstr ""
+"Project-Id-Version: CSA Projects 1.0.0\n"
+"Language: fr_FR\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Plural-Forms: nplurals=2; plural=(n > 1);\n"
+"X-Domain: csa-projects\n"
+
+#: includes/admin.php:13
+msgid "Project details"
+msgstr "Détails du projet"
+
+#: includes/admin.php:14
+msgid "Submission"
+msgstr "Soumission"
+
+#: includes/admin.php:33
+msgid ""
+"The project name is the title above, and the description is the main text "
+"box."
+msgstr ""
+"Le nom du projet est le titre ci-dessus, et la description est la zone de "
+"texte principale."
+
+#: includes/admin.php:35
+msgid "Lead organisation based in Africa"
+msgstr "Organisation principale basée en Afrique"
+
+#: includes/admin.php:47
+msgid "Imported from the European Citizen Science Platform."
+msgstr "Importé de la plateforme européenne de science citoyenne."
+
+#. translators: %s: reason code
+#: includes/admin.php:50
+msgid "Matched because: %s"
+msgstr "Retenu parce que : %s"
+
+#: includes/admin.php:53
+msgid "Original entry"
+msgstr "Fiche d’origine"
+
+#: includes/admin.php:60
+msgid "Added by an editor."
+msgstr "Ajouté par un éditeur."
+
+#: includes/admin.php:63
+msgid "Submitted by"
+msgstr "Soumis par"
+
+#. translators: %s: language name
+#: includes/admin.php:68
+msgid "Form language: %s"
+msgstr "Langue du formulaire : %s"
+
+#: includes/admin.php:70
+msgid "Private. Never shown on the site or in the export."
+msgstr "Privé. Jamais affiché sur le site ni dans l’export."
+
+#: includes/admin.php:72
+msgid "Publishing the project emails the submitter that it is listed."
+msgstr ""
+"La publication du projet envoie un courriel à la personne qui l’a soumis."
+
+#: includes/admin.php:73
+msgid "Reject…"
+msgstr "Refuser…"
+
+#: includes/admin.php:79
+msgid "lists an African country"
+msgstr "indique un pays africain"
+
+#: includes/admin.php:80
+msgid "an organisation is based in Africa"
+msgstr "une organisation est basée en Afrique"
+
+#: includes/admin.php:81
+msgid "its mapped area is in Africa"
+msgstr "sa zone cartographiée est en Afrique"
+
+#: includes/admin.php:82
+msgid "open to anyone in the world"
+msgstr "ouvert à tous dans le monde"
+
+#: includes/admin.php:83
+msgid "its text mentions Africa or an African country"
+msgstr "son texte mentionne l’Afrique ou un pays africain"
+
+#: includes/admin.php:122 includes/directory.php:24 includes/fields.php:62
+#: includes/import.php:533 includes/single.php:117
+msgid "Lead organisation"
+msgstr "Organisation principale"
+
+#: includes/admin.php:123 includes/fields.php:85 includes/single.php:135
+msgid "Where"
+msgstr "Où"
+
+#: includes/admin.php:124
+msgid "Project status"
+msgstr "État du projet"
+
+#: includes/admin.php:125
+msgid "Source"
+msgstr "Source"
+
+#: includes/admin.php:139 includes/single.php:67 includes/vocab.php:91
+msgid "Led from Africa"
+msgstr "Dirigé depuis l’Afrique"
+
+#: includes/admin.php:147
+msgid "Global"
+msgstr "Mondial"
+
+#: includes/admin.php:159 includes/admin.php:182 includes/directory.php:243
+#: includes/single.php:64
+msgid "Imported"
+msgstr "Importé"
+
+#: includes/admin.php:159 includes/admin.php:181
+msgid "Submitted"
+msgstr "Soumis"
+
+#: includes/admin.php:180
+msgid "All sources"
+msgstr "Toutes les sources"
+
+#: includes/admin.php:203
+msgid "Reject"
+msgstr "Refuser"
+
+#: includes/admin.php:240
+msgid "Reject project"
+msgstr "Refuser le projet"
+
+#: includes/admin.php:242 includes/admin.php:324 includes/admin.php:386
+msgid "Platform settings"
+msgstr "Réglages de la plateforme"
+
+#: includes/admin.php:242
+msgid "Settings"
+msgstr "Réglages"
+
+#: includes/admin.php:250
+msgid "Project not found."
+msgstr "Projet introuvable."
+
+#. translators: %s: project name
+#: includes/admin.php:264
+msgid "About your project: %s"
+msgstr "À propos de votre projet : %s"
+
+#. translators: 1: person's name, 2: project name
+#: includes/admin.php:267
+msgid ""
+"Hello %1$s,\n"
+"\n"
+"Thank you for submitting %2$s. We are not able to list it on the Africa Citizen Science Project Platform."
+msgstr ""
+"Bonjour %1$s,\n"
+"\n"
+"Merci d’avoir soumis %2$s. Nous ne pouvons pas l’inscrire sur l’Africa Citizen Science Project Platform."
+
+#: includes/admin.php:270
+msgid "You are welcome to reply to this email."
+msgstr "N’hésitez pas à répondre à ce courriel."
+
+#: includes/admin.php:278
+msgid "Project rejected"
+msgstr "Projet refusé"
+
+#: includes/admin.php:278
+msgid "The project was moved to the bin."
+msgstr "Le projet a été mis à la corbeille."
+
+#: includes/admin.php:278
+msgid "Back to pending projects"
+msgstr "Retour aux projets en attente"
+
+#. translators: %s: project name
+#: includes/admin.php:282
+msgid "Reject: %s"
+msgstr "Refuser : %s"
+
+#: includes/admin.php:283
+msgid "Reason, sent to the submitter (optional)"
+msgstr "Motif, envoyé à la personne qui l’a soumis (facultatif)"
+
+#: includes/admin.php:284
+msgid "Email the submitter"
+msgstr "Écrire à la personne qui l’a soumis"
+
+#: includes/admin.php:285
+msgid "Reject and move to the bin"
+msgstr "Refuser et mettre à la corbeille"
+
+#: includes/admin.php:285
+msgid "Cancel"
+msgstr "Annuler"
+
+#: includes/admin.php:342
+msgid "Platform page"
+msgstr "Page de la plateforme"
+
+#: includes/admin.php:342
+msgid ""
+"The page with [csap_directory]. Leave empty to use the page created on "
+"activation."
+msgstr ""
+"La page contenant [csap_directory]. Laisser vide pour utiliser la page créée"
+" à l’activation."
+
+#: includes/admin.php:343
+msgid "Submission page"
+msgstr "Page de soumission"
+
+#: includes/admin.php:343
+msgid ""
+"The page with [csap_submit]. Leave empty to use the page created on "
+"activation."
+msgstr ""
+"La page contenant [csap_submit]. Laisser vide pour utiliser la page créée à "
+"l’activation."
+
+#: includes/admin.php:344
+msgid "Moderation emails go to"
+msgstr "Courriels de modération envoyés à"
+
+#: includes/admin.php:344
+msgid ""
+"Comma-separated. Leave empty to send them to all administrators and platform"
+" moderators."
+msgstr ""
+"Séparés par des virgules. Laisser vide pour les envoyer à tous les "
+"administrateurs et modérateurs de la plateforme."
+
+#: includes/admin.php:345
+msgid "Licence for submitted listings"
+msgstr "Licence des fiches soumises"
+
+#: includes/admin.php:345
+msgid "Shown on the form and on each submitted project page."
+msgstr "Affichée sur le formulaire et sur chaque page de projet soumis."
+
+#: includes/admin.php:346
+msgid "Licence link"
+msgstr "Lien vers la licence"
+
+#: includes/admin.php:347
+msgid "Submissions per connection per hour"
+msgstr "Soumissions par connexion et par heure"
+
+#: includes/admin.php:348
+msgid "Projects per platform page"
+msgstr "Projets par page de la plateforme"
+
+#: includes/admin.php:349
+msgid "Show the project image inside the page text"
+msgstr "Afficher l’image du projet dans le texte de la page"
+
+#: includes/admin.php:349
+msgid ""
+"Tick this if the theme does not show the featured image on project pages."
+msgstr ""
+"À cocher si le thème n’affiche pas l’image mise en avant sur les pages de "
+"projet."
+
+#: includes/admin.php:355
+msgid "Shortcodes"
+msgstr "Codes courts"
+
+#: includes/admin.php:356
+msgid "Open export (PPSR Core)"
+msgstr "Export ouvert (PPSR Core)"
+
+#. translators: %s: shortcodes
+#: includes/admin.php:383
+msgid ""
+"No page is set for %s. A page may already have existed at the address the "
+"plugin wanted to use, so it created nothing there. Put the shortcode on the "
+"page you want and enter its address in the platform settings."
+msgstr ""
+"Aucune page n’est définie pour %s. Une page existait peut-être déjà à "
+"l’adresse prévue par l’extension, qui n’a donc rien créé. Placez le code "
+"court sur la page voulue et indiquez son adresse dans les réglages de la "
+"plateforme."
+
+#: includes/directory.php:16
+msgid "Country"
+msgstr "Pays"
+
+#: includes/directory.php:17
+msgid "Topic"
+msgstr "Thème"
+
+#: includes/directory.php:18 includes/fields.php:28
+msgid "Status"
+msgstr "État"
+
+#: includes/directory.php:19 includes/fields.php:45 includes/single.php:139
+msgid "What volunteers do"
+msgstr "Ce que font les bénévoles"
+
+#: includes/directory.php:20 includes/i18n.php:104
+msgid "Language"
+msgstr "Langue"
+
+#: includes/directory.php:21
+msgid "Technology"
+msgstr "Technologie"
+
+#: includes/directory.php:22 includes/fields.php:52 includes/single.php:158
+msgid "Difficulty"
+msgstr "Difficulté"
+
+#: includes/directory.php:23 includes/fields.php:36
+msgid "Who can take part"
+msgstr "Qui peut participer"
+
+#: includes/directory.php:30
+msgid "Active first"
+msgstr "Actifs d’abord"
+
+#: includes/directory.php:31
+msgid "A to Z"
+msgstr "De A à Z"
+
+#: includes/directory.php:32
+msgid "Newest on the platform"
+msgstr "Derniers ajoutés"
+
+#: includes/directory.php:33
+msgid "Recently updated"
+msgstr "Mis à jour récemment"
+
+#: includes/directory.php:153 includes/directory.php:154
+#: includes/post-type.php:34
+msgid "Search projects"
+msgstr "Rechercher des projets"
+
+#: includes/directory.php:155
+msgid "Search"
+msgstr "Rechercher"
+
+#: includes/directory.php:163
+msgid "Filters"
+msgstr "Filtres"
+
+#: includes/directory.php:167
+msgid "Any"
+msgstr "Tous"
+
+#: includes/directory.php:173
+msgid "Include projects open to anyone in the world"
+msgstr "Inclure les projets ouverts à tous dans le monde"
+
+#: includes/directory.php:177
+msgid "Sort by"
+msgstr "Trier par"
+
+#: includes/directory.php:182
+msgid "Apply filters"
+msgstr "Appliquer les filtres"
+
+#: includes/directory.php:184
+msgid "Clear all"
+msgstr "Tout effacer"
+
+#. translators: %s: number of projects
+#: includes/directory.php:192
+msgid "%s project"
+msgid_plural "%s projects"
+msgstr[0] "%s projet"
+msgstr[1] "%s projets"
+
+#: includes/directory.php:194
+msgid "Add your project"
+msgstr "Ajoutez votre projet"
+
+#: includes/directory.php:208
+msgid ""
+"No projects match these filters. Try removing one, or search for a different"
+" word."
+msgstr ""
+"Aucun projet ne correspond à ces filtres. Retirez-en un, ou cherchez un "
+"autre mot."
+
+#: includes/directory.php:255
+msgid "Anywhere in the world"
+msgstr "Partout dans le monde"
+
+#. translators: %d: number of further countries
+#: includes/directory.php:262
+msgid "and %d more"
+msgstr "et %d autres"
+
+#: includes/directory.php:265
+msgid "Where:"
+msgstr "Où :"
+
+#: includes/directory.php:282
+msgid "Pages"
+msgstr "Pages"
+
+#: includes/directory.php:289
+msgid "Previous"
+msgstr "Précédente"
+
+#: includes/directory.php:303
+msgid "Next"
+msgstr "Suivante"
+
+#: includes/fields.php:17
+msgid "Project name"
+msgstr "Nom du projet"
+
+#: includes/fields.php:19
+msgid "Aim in one sentence"
+msgstr "Objectif en une phrase"
+
+#: includes/fields.php:20
+msgid "What the project wants to find out or change."
+msgstr "Ce que le projet veut découvrir ou changer."
+
+#: includes/fields.php:22
+msgid "Description"
+msgstr "Description"
+
+#: includes/fields.php:23
+msgid "What the project does, who runs it, and what happens to the results."
+msgstr ""
+"Ce que fait le projet, qui le mène, et ce que deviennent les résultats."
+
+#: includes/fields.php:25 includes/single.php:138
+msgid "Topics"
+msgstr "Thèmes"
+
+#: includes/fields.php:26
+msgid "Choose up to three."
+msgstr "Trois au maximum."
+
+#: includes/fields.php:30
+msgid "Start date"
+msgstr "Date de début"
+
+#: includes/fields.php:32
+msgid "End date"
+msgstr "Date de fin"
+
+#: includes/fields.php:33
+msgid "Leave empty if the project is ongoing."
+msgstr "Laisser vide si le projet est en cours."
+
+#: includes/fields.php:38
+msgid "Countries where people can take part"
+msgstr "Pays où l’on peut participer"
+
+#: includes/fields.php:39
+msgid "Required unless anyone in the world can take part."
+msgstr "Obligatoire, sauf si tout le monde peut participer."
+
+#: includes/fields.php:41
+msgid "Place"
+msgstr "Lieu"
+
+#: includes/fields.php:42
+msgid "For example a city, river, lake or park."
+msgstr "Par exemple une ville, une rivière, un lac ou un parc."
+
+#: includes/fields.php:47 includes/single.php:103
+msgid "How to take part"
+msgstr "Comment participer"
+
+#: includes/fields.php:48
+msgid "The first steps for a new volunteer."
+msgstr "Les premières étapes pour un nouveau bénévole."
+
+#: includes/fields.php:50 includes/single.php:107
+msgid "Equipment needed"
+msgstr "Matériel nécessaire"
+
+#: includes/fields.php:54
+msgid "Languages volunteers can take part in"
+msgstr "Langues dans lesquelles les bénévoles peuvent participer"
+
+#: includes/fields.php:56
+msgid "Other languages"
+msgstr "Autres langues"
+
+#: includes/fields.php:58 includes/single.php:141
+msgid "Technology needed"
+msgstr "Technologie nécessaire"
+
+#: includes/fields.php:59
+msgid "Tick everything that applies."
+msgstr "Cochez tout ce qui s’applique."
+
+#: includes/fields.php:64
+msgid "Country where the lead organisation is based"
+msgstr "Pays où est basée l’organisation principale"
+
+#: includes/fields.php:66
+msgid "Project website"
+msgstr "Site web du projet"
+
+#: includes/fields.php:68
+msgid "Public contact email"
+msgstr "Courriel de contact public"
+
+#: includes/fields.php:69
+msgid ""
+"An organisation or project address, not a personal one. It is shown on the "
+"project page."
+msgstr ""
+"Une adresse de l’organisation ou du projet, pas une adresse personnelle. "
+"Elle est affichée sur la page du projet."
+
+#: includes/fields.php:71
+msgid "Contact page"
+msgstr "Page de contact"
+
+#: includes/fields.php:72 includes/fields.php:210
+msgid ""
+"Give a website, a contact email or a contact page, so volunteers can reach "
+"you."
+msgstr ""
+"Indiquez un site web, un courriel ou une page de contact, pour que les "
+"bénévoles puissent vous joindre."
+
+#: includes/fields.php:75
+msgid "Your name"
+msgstr "Votre nom"
+
+#: includes/fields.php:77
+msgid "Your email"
+msgstr "Votre courriel"
+
+#: includes/fields.php:78
+msgid ""
+"Used only to tell you when the project is listed, or to ask a question about"
+" it. Never shown."
+msgstr ""
+"Utilisé seulement pour vous prévenir quand le projet est en ligne, ou pour "
+"poser une question à son sujet. Jamais affiché."
+
+#: includes/fields.php:84
+msgid "The project"
+msgstr "Le projet"
+
+#: includes/fields.php:86
+msgid "Taking part"
+msgstr "Participer"
+
+#: includes/fields.php:87
+msgid "Organisation and contact"
+msgstr "Organisation et contact"
+
+#: includes/fields.php:88
+msgid "About you (private)"
+msgstr "À propos de vous (privé)"
+
+#: includes/fields.php:97
+msgid "Outside Africa"
+msgstr "Hors d’Afrique"
+
+#. translators: 1: field name, 2: number
+#: includes/fields.php:156
+msgid "%1$s: choose no more than %2$d."
+msgstr "%1$s : %2$d au maximum."
+
+#. translators: %s: field name
+#: includes/fields.php:176
+msgid "%s: enter a full web address."
+msgstr "%s : saisissez une adresse web complète."
+
+#. translators: %s: field name
+#: includes/fields.php:183
+msgid "%s: enter a valid email address."
+msgstr "%s : saisissez une adresse électronique valide."
+
+#. translators: 1: field name, 2: number of characters
+#: includes/fields.php:194
+msgid "%1$s: use no more than %2$d characters."
+msgstr "%1$s : %2$d caractères au maximum."
+
+#. translators: %s: field name
+#: includes/fields.php:199
+msgid "%s is required."
+msgstr "%s : champ obligatoire."
+
+#: includes/fields.php:207
+msgid ""
+"Choose at least one country, or say that anyone in the world can take part."
+msgstr ""
+"Choisissez au moins un pays, ou indiquez que tout le monde peut participer."
+
+#: includes/fields.php:214
+msgid "The end date is before the start date."
+msgstr "La date de fin est antérieure à la date de début."
+
+#: includes/fields.php:309
+msgid "Type to filter the list"
+msgstr "Tapez pour filtrer la liste"
+
+#: includes/fields.php:309
+msgid "Filter the list"
+msgstr "Filtrer la liste"
+
+#: includes/fields.php:330
+msgid "Choose…"
+msgstr "Choisir…"
+
+#: includes/import.php:19 includes/import.php:492
+msgid "Import from citizenscience.eu"
+msgstr "Importer depuis citizenscience.eu"
+
+#: includes/import.php:19
+msgid "Import"
+msgstr "Importer"
+
+#: includes/import.php:428
+msgid "The data could not be read as JSON."
+msgstr "Les données n’ont pas pu être lues comme du JSON."
+
+#. translators: %s: error message
+#: includes/import.php:473
+msgid "Could not reach the European platform: %s"
+msgstr "Impossible de joindre la plateforme européenne : %s"
+
+#. translators: %d: HTTP status code
+#: includes/import.php:476
+msgid "The European platform answered with status %d."
+msgstr "La plateforme européenne a répondu avec le code %d."
+
+#. translators: 1: number kept, 2: number read
+#: includes/import.php:487
+msgid "%1$d of %2$d projects are relevant. Review them below, then import."
+msgstr ""
+"%1$d projets sur %2$d sont pertinents. Vérifiez-les ci-dessous, puis "
+"importez."
+
+#: includes/import.php:494
+msgid ""
+"This copies projects from the European Citizen Science Platform into the "
+"platform: projects that list an African country, have an organisation based "
+"in Africa, are mapped in Africa, or are open to anyone in the world. "
+"Projects whose text mentions Africa or an African country are also offered, "
+"for you to check. Imported projects are labelled \"Imported\" and link back "
+"to their original entry. Running the import again skips projects already "
+"imported."
+msgstr ""
+"Ceci copie sur la plateforme des projets de la plateforme européenne de "
+"science citoyenne : ceux qui indiquent un pays africain, ont une "
+"organisation basée en Afrique, sont cartographiés en Afrique, ou sont "
+"ouverts à tous dans le monde. Les projets dont le texte mentionne l’Afrique "
+"ou un pays africain sont aussi proposés, pour vérification. Les projets "
+"importés portent la mention « Importé » et renvoient à leur fiche d’origine."
+" Relancer l’import ignore les projets déjà importés."
+
+#: includes/import.php:496
+msgid "Step 1: get the projects"
+msgstr "Étape 1 : récupérer les projets"
+
+#: includes/import.php:499
+msgid "Fetch from citizenscience.eu"
+msgstr "Récupérer depuis citizenscience.eu"
+
+#: includes/import.php:500
+msgid ""
+"If the site cannot reach the European platform, open the address below in a "
+"browser, save the page as a .json file, and upload it here instead:"
+msgstr ""
+"Si le site ne peut pas joindre la plateforme européenne, ouvrez l’adresse "
+"ci-dessous dans un navigateur, enregistrez la page comme fichier .json et "
+"téléversez-le ici :"
+
+#: includes/import.php:501
+msgid "Upload and read"
+msgstr "Téléverser et lire"
+
+#: includes/import.php:516
+msgid "Step 2: review and import"
+msgstr "Étape 2 : vérifier et importer"
+
+#. translators: %s: date and time
+#: includes/import.php:519
+msgid "Data read on %s."
+msgstr "Données lues le %s."
+
+#: includes/import.php:530
+msgid "Copy each project image into the media library"
+msgstr "Copier l’image de chaque projet dans la médiathèque"
+
+#: includes/import.php:531
+msgid ""
+"Save projects that matched only by their text as pending, for review "
+"(recommended: these include false matches)"
+msgstr ""
+"Enregistrer en attente les projets retenus seulement par leur texte, pour "
+"vérification (recommandé : ils comprennent de fausses correspondances)"
+
+#: includes/import.php:532
+msgid "Tick all"
+msgstr "Tout cocher"
+
+#: includes/import.php:532
+msgid "Untick all"
+msgstr "Tout décocher"
+
+#: includes/import.php:533 includes/post-type.php:28
+msgid "Project"
+msgstr "Projet"
+
+#: includes/import.php:533
+msgid "Matched because"
+msgstr "Retenu parce que"
+
+#: includes/import.php:533
+msgid "Countries"
+msgstr "Pays"
+
+#: includes/import.php:546
+msgid "(already imported)"
+msgstr "(déjà importé)"
+
+#: includes/import.php:552
+msgid "Import the ticked projects"
+msgstr "Importer les projets cochés"
+
+#: includes/import.php:565
+msgid "Tick at least one project."
+msgstr "Cochez au moins un projet."
+
+#: includes/import.php:566
+msgid "Importing…"
+msgstr "Import en cours…"
+
+#. translators: 1: created, 2: skipped, 3: failed
+#: includes/import.php:568
+msgid "Finished: %1$s created, %2$s skipped, %3$s failed."
+msgstr "Terminé : %1$s créés, %2$s ignorés, %3$s en échec."
+
+#: includes/import.php:569
+msgid "View imported projects"
+msgstr "Voir les projets importés"
+
+#: includes/import.php:570
+msgid ""
+"A batch failed. You can press the button again: projects already imported "
+"are skipped."
+msgstr ""
+"Un lot a échoué. Vous pouvez appuyer de nouveau sur le bouton : les projets "
+"déjà importés sont ignorés."
+
+#: includes/post-type.php:27
+msgid "Projects"
+msgstr "Projets"
+
+#: includes/post-type.php:29
+msgid "Project platform"
+msgstr "Plateforme de projets"
+
+#: includes/post-type.php:30 includes/post-type.php:31
+msgid "Add project"
+msgstr "Ajouter un projet"
+
+#: includes/post-type.php:32
+msgid "Edit project"
+msgstr "Modifier le projet"
+
+#: includes/post-type.php:33
+msgid "View project"
+msgstr "Voir le projet"
+
+#: includes/post-type.php:35
+msgid "No projects found."
+msgstr "Aucun projet trouvé."
+
+#: includes/post-type.php:36
+msgid "All projects"
+msgstr "Tous les projets"
+
+#: includes/single.php:88
+msgid "Visit the project website"
+msgstr "Voir le site du projet"
+
+#: includes/single.php:91
+msgid "Email the project"
+msgstr "Écrire au projet"
+
+#: includes/single.php:93
+msgid "Contact the project"
+msgstr "Contacter le projet"
+
+#: includes/single.php:99
+msgid "About the project"
+msgstr "À propos du projet"
+
+#: includes/single.php:140
+msgid "Languages"
+msgstr "Langues"
+
+#. translators: %s: date
+#: includes/single.php:163
+msgid "Started %s"
+msgstr "Commencé le %s"
+
+#. translators: %s: date
+#: includes/single.php:167
+msgid "Ended %s"
+msgstr "Terminé le %s"
+
+#: includes/single.php:170
+msgid "Dates"
+msgstr "Dates"
+
+#: includes/single.php:173
+msgid "Details"
+msgstr "Détails"
+
+#. translators: %s: linked name of the source platform
+#: includes/single.php:186
+msgid "This entry was imported from the %s. Details may have changed since."
+msgstr ""
+"Cette fiche a été importée de la %s. Certaines informations ont pu changer "
+"depuis."
+
+#: includes/single.php:187
+msgid "European Citizen Science Platform"
+msgstr "plateforme européenne de science citoyenne"
+
+#. translators: %s: licence name
+#: includes/single.php:193
+msgid "Listing text published under %s."
+msgstr "Texte de la fiche publié sous licence %s."
+
+#. translators: %s: date
+#: includes/single.php:197
+msgid "Last updated %s"
+msgstr "Dernière mise à jour : %s"
+
+#: includes/single.php:199 includes/submit.php:337
+msgid "Back to all projects"
+msgstr "Retour à tous les projets"
+
+#: includes/submit.php:86
+msgid ""
+"The form was sent too quickly. Please check your entries and send it again."
+msgstr ""
+"Le formulaire a été envoyé trop vite. Vérifiez vos réponses et renvoyez-le."
+
+#: includes/submit.php:89
+msgid ""
+"Too many submissions from this connection in the last hour. Please try again"
+" later."
+msgstr ""
+"Trop de soumissions depuis cette connexion au cours de la dernière heure. "
+"Réessayez plus tard."
+
+#: includes/submit.php:92
+msgid "Please confirm the statement above the button."
+msgstr "Merci de confirmer la déclaration au-dessus du bouton."
+
+#: includes/submit.php:100 includes/submit.php:104
+msgid "The image could not be used. Use a JPEG, PNG or WebP file under 5 MB."
+msgstr ""
+"L’image n’a pas pu être utilisée. Utilisez un fichier JPEG, PNG ou WebP de "
+"moins de 5 Mo."
+
+#: includes/submit.php:129
+msgid "Something went wrong while saving. Please try again."
+msgstr "Un problème est survenu lors de l’enregistrement. Réessayez."
+
+#. translators: %s: project name
+#: includes/submit.php:269
+msgid "We received your project: %s"
+msgstr "Nous avons reçu votre projet : %s"
+
+#. translators: 1: person's name, 2: project name
+#: includes/submit.php:272
+msgid ""
+"Hello %1$s,\n"
+"\n"
+"Thank you for adding %2$s to the Africa Citizen Science Project Platform. We check every entry before it appears, usually within a few days. We will write again when it is listed.\n"
+"\n"
+"Citizen Science Africa"
+msgstr ""
+"Bonjour %1$s,\n"
+"\n"
+"Merci d’avoir ajouté %2$s à l’Africa Citizen Science Project Platform. Nous vérifions chaque fiche avant sa publication, en général sous quelques jours. Nous vous écrirons de nouveau dès qu’il sera en ligne.\n"
+"\n"
+"Citizen Science Africa"
+
+#. translators: %s: project name
+#: includes/submit.php:307
+msgid "Your project is now listed: %s"
+msgstr "Votre projet est maintenant en ligne : %s"
+
+#. translators: 1: person's name, 2: project name, 3: link
+#: includes/submit.php:310
+msgid ""
+"Hello %1$s,\n"
+"\n"
+"%2$s is now listed on the Africa Citizen Science Project Platform:\n"
+"%3$s\n"
+"\n"
+"To change anything on the page, reply to this email.\n"
+"\n"
+"Citizen Science Africa"
+msgstr ""
+"Bonjour %1$s,\n"
+"\n"
+"%2$s figure maintenant sur l’Africa Citizen Science Project Platform :\n"
+"%3$s\n"
+"\n"
+"Pour modifier quoi que ce soit sur la page, répondez à ce courriel.\n"
+"\n"
+"Citizen Science Africa"
+
+#: includes/submit.php:333
+msgid "Thank you"
+msgstr "Merci"
+
+#: includes/submit.php:334
+msgid ""
+"We received your project. We check every entry before it appears, usually "
+"within a few days, and we will email you when it is listed."
+msgstr ""
+"Nous avons reçu votre projet. Nous vérifions chaque fiche avant sa "
+"publication, en général sous quelques jours, et nous vous écrirons dès qu’il"
+" sera en ligne."
+
+#: includes/submit.php:349
+msgid "Please correct the following:"
+msgstr "Merci de corriger les points suivants :"
+
+#: includes/submit.php:359
+msgid "Fields marked <span class=\"csap-req\">*</span> are required."
+msgstr "Les champs marqués <span class=\"csap-req\">*</span> sont obligatoires."
+
+#: includes/submit.php:362
+msgid "Image (optional)"
+msgstr "Image (facultatif)"
+
+#: includes/submit.php:363
+msgid "A photo or logo for the project page"
+msgstr "Une photo ou un logo pour la page du projet"
+
+#: includes/submit.php:364
+msgid ""
+"JPEG, PNG or WebP, under 5 MB. Only send a picture you have the right to "
+"share. Avoid pictures where people can be recognised unless they agreed."
+msgstr ""
+"JPEG, PNG ou WebP, moins de 5 Mo. N’envoyez qu’une image que vous avez le "
+"droit de partager. Évitez les images où des personnes sont reconnaissables "
+"sans leur accord."
+
+#. translators: %s: licence name, linked
+#: includes/submit.php:379
+msgid ""
+"I may share this information on behalf of the project, and I agree that it "
+"is published on the platform under %s. My name and email stay private."
+msgstr ""
+"Je suis autorisé·e à communiquer ces informations au nom du projet, et "
+"j’accepte qu’elles soient publiées sur la plateforme sous licence %s. Mon "
+"nom et mon courriel restent privés."
+
+#: includes/submit.php:384
+msgid "Send for review"
+msgstr "Envoyer pour vérification"
+
+#: includes/vocab.php:10
+msgid "Active"
+msgstr "Actif"
+
+#: includes/vocab.php:11
+msgid "Periodically active"
+msgstr "Actif par périodes"
+
+#: includes/vocab.php:12
+msgid "Not yet started"
+msgstr "Pas encore commencé"
+
+#: includes/vocab.php:13
+msgid "On hold"
+msgstr "En pause"
+
+#: includes/vocab.php:14
+msgid "Completed"
+msgstr "Terminé"
+
+#: includes/vocab.php:15
+msgid "Abandoned"
+msgstr "Abandonné"
+
+#: includes/vocab.php:21
+msgid "Global (anyone can take part)"
+msgstr "Mondial (tout le monde peut participer)"
+
+#: includes/vocab.php:22
+msgid "Continental or multi-country"
+msgstr "Continental ou plusieurs pays"
+
+#: includes/vocab.php:23
+msgid "National"
+msgstr "National"
+
+#: includes/vocab.php:24
+msgid "Regional or provincial"
+msgstr "Régional ou provincial"
+
+#: includes/vocab.php:25
+msgid "City or town"
+msgstr "Ville"
+
+#: includes/vocab.php:26
+msgid "Local (neighbourhood, village, site)"
+msgstr "Local (quartier, village, site)"
+
+#: includes/vocab.php:32
+msgid "Easy"
+msgstr "Facile"
+
+#: includes/vocab.php:33
+msgid "Medium"
+msgstr "Moyen"
+
+#: includes/vocab.php:34
+msgid "Hard"
+msgstr "Difficile"
+
+#: includes/vocab.php:40
+msgid "Water"
+msgstr "Eau"
+
+#: includes/vocab.php:41
+msgid "Biodiversity and wildlife"
+msgstr "Biodiversité et faune"
+
+#: includes/vocab.php:42
+msgid "Ecology and environment"
+msgstr "Écologie et environnement"
+
+#: includes/vocab.php:43
+msgid "Agriculture and food"
+msgstr "Agriculture et alimentation"
+
+#: includes/vocab.php:44
+msgid "Air quality"
+msgstr "Qualité de l’air"
+
+#: includes/vocab.php:45
+msgid "Climate and weather"
+msgstr "Climat et météo"
+
+#: includes/vocab.php:46
+msgid "Waste and pollution"
+msgstr "Déchets et pollution"
+
+#: includes/vocab.php:47
+msgid "Oceans and coasts"
+msgstr "Océans et littoral"
+
+#: includes/vocab.php:48
+msgid "Health"
+msgstr "Santé"
+
+#: includes/vocab.php:49
+msgid "Geography and mapping"
+msgstr "Géographie et cartographie"
+
+#: includes/vocab.php:50
+msgid "Cities and transport"
+msgstr "Villes et transports"
+
+#: includes/vocab.php:51
+msgid "Energy"
+msgstr "Énergie"
+
+#: includes/vocab.php:52
+msgid "Astronomy and space"
+msgstr "Astronomie et espace"
+
+#: includes/vocab.php:53
+msgid "Culture, history and language"
+msgstr "Culture, histoire et langues"
+
+#: includes/vocab.php:54
+msgid "Society and economy"
+msgstr "Société et économie"
+
+#: includes/vocab.php:55
+msgid "Technology and computing"
+msgstr "Technologie et informatique"
+
+#: includes/vocab.php:56
+msgid "Education"
+msgstr "Éducation"
+
+#: includes/vocab.php:57 includes/vocab.php:75
+msgid "Other"
+msgstr "Autre"
+
+#: includes/vocab.php:63
+msgid "Observing and recording"
+msgstr "Observer et noter"
+
+#: includes/vocab.php:64
+msgid "Measuring"
+msgstr "Mesurer"
+
+#: includes/vocab.php:65
+msgid "Collecting samples"
+msgstr "Prélever des échantillons"
+
+#: includes/vocab.php:66
+msgid "Analysing samples"
+msgstr "Analyser des échantillons"
+
+#: includes/vocab.php:67
+msgid "Taking photos or recordings"
+msgstr "Prendre des photos ou des enregistrements"
+
+#: includes/vocab.php:68
+msgid "Classifying or identifying"
+msgstr "Classer ou identifier"
+
+#: includes/vocab.php:69
+msgid "Transcribing or annotating"
+msgstr "Transcrire ou annoter"
+
+#: includes/vocab.php:70
+msgid "Analysing data"
+msgstr "Analyser des données"
+
+#: includes/vocab.php:71
+msgid "Mapping"
+msgstr "Cartographier"
+
+#: includes/vocab.php:72
+msgid "Surveys and interviews"
+msgstr "Enquêtes et entretiens"
+
+#: includes/vocab.php:73
+msgid "Designing the project or solutions"
+msgstr "Concevoir le projet ou des solutions"
+
+#: includes/vocab.php:74
+msgid "Outreach and sharing results"
+msgstr "Sensibilisation et partage des résultats"
+
+#: includes/vocab.php:81
+msgid "No phone or computer needed"
+msgstr "Ni téléphone ni ordinateur nécessaire"
+
+#: includes/vocab.php:82
+msgid "Basic phone (SMS, USSD or calls)"
+msgstr "Téléphone simple (SMS, USSD ou appels)"
+
+#: includes/vocab.php:83
+msgid "Smartphone"
+msgstr "Smartphone"
+
+#: includes/vocab.php:84
+msgid "Computer"
+msgstr "Ordinateur"
+
+#: includes/vocab.php:85
+msgid "Works offline"
+msgstr "Fonctionne hors connexion"
+
+#: includes/vocab.php:92
+msgid "Led from outside Africa"
+msgstr "Dirigé depuis l’extérieur de l’Afrique"
+
+#: includes/vocab.php:93
+msgid "Not known"
+msgstr "Inconnu"
+
+#: includes/vocab.php:138
+msgid "Sign language"
+msgstr "Langue des signes"

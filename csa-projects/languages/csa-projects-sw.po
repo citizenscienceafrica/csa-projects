@@ -1,0 +1,774 @@
+# Draft translation for review by a native speaker. Admin screens stay in English.
+msgid ""
+msgstr ""
+"Project-Id-Version: CSA Projects 1.0.0\n"
+"Language: sw\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Plural-Forms: nplurals=2; plural=(n != 1);\n"
+"X-Domain: csa-projects\n"
+
+#: includes/admin.php:122 includes/directory.php:24 includes/fields.php:62
+#: includes/import.php:533 includes/single.php:117
+msgid "Lead organisation"
+msgstr "Shirika kiongozi"
+
+#: includes/admin.php:123 includes/fields.php:85 includes/single.php:135
+msgid "Where"
+msgstr "Wapi"
+
+#: includes/admin.php:139 includes/single.php:67 includes/vocab.php:91
+msgid "Led from Africa"
+msgstr "Unaongozwa kutoka Afrika"
+
+#: includes/admin.php:159 includes/admin.php:182 includes/directory.php:243
+#: includes/single.php:64
+msgid "Imported"
+msgstr "Umeingizwa"
+
+#. translators: %s: project name
+#: includes/admin.php:264
+msgid "About your project: %s"
+msgstr "Kuhusu mradi wako: %s"
+
+#. translators: 1: person's name, 2: project name
+#: includes/admin.php:267
+msgid ""
+"Hello %1$s,\n"
+"\n"
+"Thank you for submitting %2$s. We are not able to list it on the Africa Citizen Science Project Platform."
+msgstr ""
+"Habari %1$s,\n"
+"\n"
+"Asante kwa kuwasilisha %2$s. Hatuwezi kuuorodhesha kwenye Africa Citizen Science Project Platform."
+
+#: includes/admin.php:270
+msgid "You are welcome to reply to this email."
+msgstr "Karibu kujibu barua pepe hii."
+
+#: includes/directory.php:16
+msgid "Country"
+msgstr "Nchi"
+
+#: includes/directory.php:17
+msgid "Topic"
+msgstr "Mada"
+
+#: includes/directory.php:18 includes/fields.php:28
+msgid "Status"
+msgstr "Hali"
+
+#: includes/directory.php:19 includes/fields.php:45 includes/single.php:139
+msgid "What volunteers do"
+msgstr "Kazi ya wajitoleaji"
+
+#: includes/directory.php:20 includes/i18n.php:104
+msgid "Language"
+msgstr "Lugha"
+
+#: includes/directory.php:21
+msgid "Technology"
+msgstr "Teknolojia"
+
+#: includes/directory.php:22 includes/fields.php:52 includes/single.php:158
+msgid "Difficulty"
+msgstr "Ugumu"
+
+#: includes/directory.php:23 includes/fields.php:36
+msgid "Who can take part"
+msgstr "Nani anaweza kushiriki"
+
+#: includes/directory.php:30
+msgid "Active first"
+msgstr "Inayoendelea kwanza"
+
+#: includes/directory.php:31
+msgid "A to Z"
+msgstr "A hadi Z"
+
+#: includes/directory.php:32
+msgid "Newest on the platform"
+msgstr "Mipya zaidi kwenye jukwaa"
+
+#: includes/directory.php:33
+msgid "Recently updated"
+msgstr "Iliyosasishwa hivi karibuni"
+
+#: includes/directory.php:153 includes/directory.php:154
+#: includes/post-type.php:34
+msgid "Search projects"
+msgstr "Tafuta miradi"
+
+#: includes/directory.php:155
+msgid "Search"
+msgstr "Tafuta"
+
+#: includes/directory.php:163
+msgid "Filters"
+msgstr "Vichujio"
+
+#: includes/directory.php:167
+msgid "Any"
+msgstr "Yoyote"
+
+#: includes/directory.php:173
+msgid "Include projects open to anyone in the world"
+msgstr "Jumuisha miradi iliyo wazi kwa yeyote duniani"
+
+#: includes/directory.php:177
+msgid "Sort by"
+msgstr "Panga kwa"
+
+#: includes/directory.php:182
+msgid "Apply filters"
+msgstr "Tumia vichujio"
+
+#: includes/directory.php:184
+msgid "Clear all"
+msgstr "Futa vyote"
+
+#. translators: %s: number of projects
+#: includes/directory.php:192
+msgid "%s project"
+msgid_plural "%s projects"
+msgstr[0] "mradi %s"
+msgstr[1] "miradi %s"
+
+#: includes/directory.php:194
+msgid "Add your project"
+msgstr "Ongeza mradi wako"
+
+#: includes/directory.php:208
+msgid ""
+"No projects match these filters. Try removing one, or search for a different"
+" word."
+msgstr ""
+"Hakuna mradi unaolingana na vichujio hivi. Ondoa kimoja, au tafuta neno "
+"jingine."
+
+#: includes/directory.php:255
+msgid "Anywhere in the world"
+msgstr "Popote duniani"
+
+#. translators: %d: number of further countries
+#: includes/directory.php:262
+msgid "and %d more"
+msgstr "na mengine %d"
+
+#: includes/directory.php:265
+msgid "Where:"
+msgstr "Wapi:"
+
+#: includes/directory.php:282
+msgid "Pages"
+msgstr "Kurasa"
+
+#: includes/directory.php:289
+msgid "Previous"
+msgstr "Iliyotangulia"
+
+#: includes/directory.php:303
+msgid "Next"
+msgstr "Inayofuata"
+
+#: includes/fields.php:17
+msgid "Project name"
+msgstr "Jina la mradi"
+
+#: includes/fields.php:19
+msgid "Aim in one sentence"
+msgstr "Lengo kwa sentensi moja"
+
+#: includes/fields.php:20
+msgid "What the project wants to find out or change."
+msgstr "Kile mradi unataka kugundua au kubadilisha."
+
+#: includes/fields.php:22
+msgid "Description"
+msgstr "Maelezo"
+
+#: includes/fields.php:23
+msgid "What the project does, who runs it, and what happens to the results."
+msgstr "Mradi unafanya nini, nani anauendesha, na matokeo yanatumikaje."
+
+#: includes/fields.php:25 includes/single.php:138
+msgid "Topics"
+msgstr "Mada"
+
+#: includes/fields.php:26
+msgid "Choose up to three."
+msgstr "Chagua hadi tatu."
+
+#: includes/fields.php:30
+msgid "Start date"
+msgstr "Tarehe ya kuanza"
+
+#: includes/fields.php:32
+msgid "End date"
+msgstr "Tarehe ya kumaliza"
+
+#: includes/fields.php:33
+msgid "Leave empty if the project is ongoing."
+msgstr "Acha wazi ikiwa mradi unaendelea."
+
+#: includes/fields.php:38
+msgid "Countries where people can take part"
+msgstr "Nchi ambazo watu wanaweza kushiriki"
+
+#: includes/fields.php:39
+msgid "Required unless anyone in the world can take part."
+msgstr "Inahitajika isipokuwa kama yeyote duniani anaweza kushiriki."
+
+#: includes/fields.php:41
+msgid "Place"
+msgstr "Mahali"
+
+#: includes/fields.php:42
+msgid "For example a city, river, lake or park."
+msgstr "Kwa mfano mji, mto, ziwa au hifadhi."
+
+#: includes/fields.php:47 includes/single.php:103
+msgid "How to take part"
+msgstr "Jinsi ya kushiriki"
+
+#: includes/fields.php:48
+msgid "The first steps for a new volunteer."
+msgstr "Hatua za kwanza kwa mjitoleaji mpya."
+
+#: includes/fields.php:50 includes/single.php:107
+msgid "Equipment needed"
+msgstr "Vifaa vinavyohitajika"
+
+#: includes/fields.php:54
+msgid "Languages volunteers can take part in"
+msgstr "Lugha ambazo wajitoleaji wanaweza kushiriki"
+
+#: includes/fields.php:56
+msgid "Other languages"
+msgstr "Lugha nyingine"
+
+#: includes/fields.php:58 includes/single.php:141
+msgid "Technology needed"
+msgstr "Teknolojia inayohitajika"
+
+#: includes/fields.php:59
+msgid "Tick everything that applies."
+msgstr "Weka alama kwa vyote vinavyohusika."
+
+#: includes/fields.php:64
+msgid "Country where the lead organisation is based"
+msgstr "Nchi ambako shirika kiongozi liko"
+
+#: includes/fields.php:66
+msgid "Project website"
+msgstr "Tovuti ya mradi"
+
+#: includes/fields.php:68
+msgid "Public contact email"
+msgstr "Barua pepe ya mawasiliano ya umma"
+
+#: includes/fields.php:69
+msgid ""
+"An organisation or project address, not a personal one. It is shown on the "
+"project page."
+msgstr ""
+"Anwani ya shirika au ya mradi, si ya mtu binafsi. Inaonyeshwa kwenye ukurasa"
+" wa mradi."
+
+#: includes/fields.php:71
+msgid "Contact page"
+msgstr "Ukurasa wa mawasiliano"
+
+#: includes/fields.php:72 includes/fields.php:210
+msgid ""
+"Give a website, a contact email or a contact page, so volunteers can reach "
+"you."
+msgstr ""
+"Toa tovuti, barua pepe au ukurasa wa mawasiliano, ili wajitoleaji waweze "
+"kukufikia."
+
+#: includes/fields.php:75
+msgid "Your name"
+msgstr "Jina lako"
+
+#: includes/fields.php:77
+msgid "Your email"
+msgstr "Barua pepe yako"
+
+#: includes/fields.php:78
+msgid ""
+"Used only to tell you when the project is listed, or to ask a question about"
+" it. Never shown."
+msgstr ""
+"Inatumika tu kukujulisha mradi unapoorodheshwa, au kuuliza swali kuuhusu. "
+"Haionyeshwi kamwe."
+
+#: includes/fields.php:84
+msgid "The project"
+msgstr "Mradi"
+
+#: includes/fields.php:86
+msgid "Taking part"
+msgstr "Kushiriki"
+
+#: includes/fields.php:87
+msgid "Organisation and contact"
+msgstr "Shirika na mawasiliano"
+
+#: includes/fields.php:88
+msgid "About you (private)"
+msgstr "Kuhusu wewe (siri)"
+
+#: includes/fields.php:97
+msgid "Outside Africa"
+msgstr "Nje ya Afrika"
+
+#. translators: 1: field name, 2: number
+#: includes/fields.php:156
+msgid "%1$s: choose no more than %2$d."
+msgstr "%1$s: chagua zisizozidi %2$d."
+
+#. translators: %s: field name
+#: includes/fields.php:176
+msgid "%s: enter a full web address."
+msgstr "%s: andika anwani kamili ya tovuti."
+
+#. translators: %s: field name
+#: includes/fields.php:183
+msgid "%s: enter a valid email address."
+msgstr "%s: andika barua pepe sahihi."
+
+#. translators: 1: field name, 2: number of characters
+#: includes/fields.php:194
+msgid "%1$s: use no more than %2$d characters."
+msgstr "%1$s: tumia herufi zisizozidi %2$d."
+
+#. translators: %s: field name
+#: includes/fields.php:199
+msgid "%s is required."
+msgstr "%s inahitajika."
+
+#: includes/fields.php:207
+msgid ""
+"Choose at least one country, or say that anyone in the world can take part."
+msgstr ""
+"Chagua angalau nchi moja, au sema kwamba yeyote duniani anaweza kushiriki."
+
+#: includes/fields.php:214
+msgid "The end date is before the start date."
+msgstr "Tarehe ya kumaliza iko kabla ya tarehe ya kuanza."
+
+#: includes/fields.php:309
+msgid "Type to filter the list"
+msgstr "Andika ili kuchuja orodha"
+
+#: includes/fields.php:309
+msgid "Filter the list"
+msgstr "Chuja orodha"
+
+#: includes/fields.php:330
+msgid "Choose…"
+msgstr "Chagua…"
+
+#: includes/import.php:533 includes/post-type.php:28
+msgid "Project"
+msgstr "Mradi"
+
+#: includes/single.php:88
+msgid "Visit the project website"
+msgstr "Tembelea tovuti ya mradi"
+
+#: includes/single.php:91
+msgid "Email the project"
+msgstr "Tuma barua pepe kwa mradi"
+
+#: includes/single.php:93
+msgid "Contact the project"
+msgstr "Wasiliana na mradi"
+
+#: includes/single.php:99
+msgid "About the project"
+msgstr "Kuhusu mradi"
+
+#: includes/single.php:140
+msgid "Languages"
+msgstr "Lugha"
+
+#. translators: %s: date
+#: includes/single.php:163
+msgid "Started %s"
+msgstr "Ulianza %s"
+
+#. translators: %s: date
+#: includes/single.php:167
+msgid "Ended %s"
+msgstr "Uliisha %s"
+
+#: includes/single.php:170
+msgid "Dates"
+msgstr "Tarehe"
+
+#: includes/single.php:173
+msgid "Details"
+msgstr "Maelezo zaidi"
+
+#. translators: %s: linked name of the source platform
+#: includes/single.php:186
+msgid "This entry was imported from the %s. Details may have changed since."
+msgstr ""
+"Taarifa hii imeingizwa kutoka %s. Huenda baadhi ya maelezo yamebadilika "
+"tangu hapo."
+
+#: includes/single.php:187
+msgid "European Citizen Science Platform"
+msgstr "Jukwaa la Ulaya la Sayansi ya Wananchi"
+
+#. translators: %s: licence name
+#: includes/single.php:193
+msgid "Listing text published under %s."
+msgstr "Maandishi ya taarifa hii yamechapishwa chini ya %s."
+
+#. translators: %s: date
+#: includes/single.php:197
+msgid "Last updated %s"
+msgstr "Ilisasishwa mwisho %s"
+
+#: includes/single.php:199 includes/submit.php:337
+msgid "Back to all projects"
+msgstr "Rudi kwenye miradi yote"
+
+#: includes/submit.php:86
+msgid ""
+"The form was sent too quickly. Please check your entries and send it again."
+msgstr "Fomu imetumwa haraka mno. Tafadhali kagua majibu yako na uitume tena."
+
+#: includes/submit.php:89
+msgid ""
+"Too many submissions from this connection in the last hour. Please try again"
+" later."
+msgstr ""
+"Mawasilisho mengi mno kutoka muunganisho huu katika saa iliyopita. Tafadhali"
+" jaribu tena baadaye."
+
+#: includes/submit.php:92
+msgid "Please confirm the statement above the button."
+msgstr "Tafadhali thibitisha kauli iliyo juu ya kitufe."
+
+#: includes/submit.php:100 includes/submit.php:104
+msgid "The image could not be used. Use a JPEG, PNG or WebP file under 5 MB."
+msgstr ""
+"Picha haikuweza kutumika. Tumia faili ya JPEG, PNG au WebP iliyo chini ya MB"
+" 5."
+
+#: includes/submit.php:129
+msgid "Something went wrong while saving. Please try again."
+msgstr "Hitilafu imetokea wakati wa kuhifadhi. Tafadhali jaribu tena."
+
+#. translators: %s: project name
+#: includes/submit.php:269
+msgid "We received your project: %s"
+msgstr "Tumepokea mradi wako: %s"
+
+#. translators: 1: person's name, 2: project name
+#: includes/submit.php:272
+msgid ""
+"Hello %1$s,\n"
+"\n"
+"Thank you for adding %2$s to the Africa Citizen Science Project Platform. We check every entry before it appears, usually within a few days. We will write again when it is listed.\n"
+"\n"
+"Citizen Science Africa"
+msgstr ""
+"Habari %1$s,\n"
+"\n"
+"Asante kwa kuongeza %2$s kwenye Africa Citizen Science Project Platform. Tunakagua kila mradi kabla haujaonekana, kwa kawaida ndani ya siku chache. Tutakuandikia tena utakapoorodheshwa.\n"
+"\n"
+"Citizen Science Africa"
+
+#. translators: %s: project name
+#: includes/submit.php:307
+msgid "Your project is now listed: %s"
+msgstr "Mradi wako sasa umeorodheshwa: %s"
+
+#. translators: 1: person's name, 2: project name, 3: link
+#: includes/submit.php:310
+msgid ""
+"Hello %1$s,\n"
+"\n"
+"%2$s is now listed on the Africa Citizen Science Project Platform:\n"
+"%3$s\n"
+"\n"
+"To change anything on the page, reply to this email.\n"
+"\n"
+"Citizen Science Africa"
+msgstr ""
+"Habari %1$s,\n"
+"\n"
+"%2$s sasa umeorodheshwa kwenye Africa Citizen Science Project Platform:\n"
+"%3$s\n"
+"\n"
+"Ili kubadilisha chochote kwenye ukurasa, jibu barua pepe hii.\n"
+"\n"
+"Citizen Science Africa"
+
+#: includes/submit.php:333
+msgid "Thank you"
+msgstr "Asante"
+
+#: includes/submit.php:334
+msgid ""
+"We received your project. We check every entry before it appears, usually "
+"within a few days, and we will email you when it is listed."
+msgstr ""
+"Tumepokea mradi wako. Tunakagua kila mradi kabla haujaonekana, kwa kawaida "
+"ndani ya siku chache, na tutakutumia barua pepe utakapoorodheshwa."
+
+#: includes/submit.php:349
+msgid "Please correct the following:"
+msgstr "Tafadhali sahihisha yafuatayo:"
+
+#: includes/submit.php:359
+msgid "Fields marked <span class=\"csap-req\">*</span> are required."
+msgstr "Sehemu zenye alama <span class=\"csap-req\">*</span> ni lazima."
+
+#: includes/submit.php:362
+msgid "Image (optional)"
+msgstr "Picha (si lazima)"
+
+#: includes/submit.php:363
+msgid "A photo or logo for the project page"
+msgstr "Picha au nembo kwa ukurasa wa mradi"
+
+#: includes/submit.php:364
+msgid ""
+"JPEG, PNG or WebP, under 5 MB. Only send a picture you have the right to "
+"share. Avoid pictures where people can be recognised unless they agreed."
+msgstr ""
+"JPEG, PNG au WebP, chini ya MB 5. Tuma tu picha ambayo una haki ya "
+"kuishiriki. Epuka picha ambazo watu wanatambulika isipokuwa wamekubali."
+
+#. translators: %s: licence name, linked
+#: includes/submit.php:379
+msgid ""
+"I may share this information on behalf of the project, and I agree that it "
+"is published on the platform under %s. My name and email stay private."
+msgstr ""
+"Nina ruhusa ya kutoa taarifa hizi kwa niaba ya mradi, na ninakubali "
+"zichapishwe kwenye jukwaa chini ya %s. Jina langu na barua pepe yangu "
+"vinabaki siri."
+
+#: includes/submit.php:384
+msgid "Send for review"
+msgstr "Tuma kwa ukaguzi"
+
+#: includes/vocab.php:10
+msgid "Active"
+msgstr "Unaendelea"
+
+#: includes/vocab.php:11
+msgid "Periodically active"
+msgstr "Hufanyika mara kwa mara"
+
+#: includes/vocab.php:12
+msgid "Not yet started"
+msgstr "Bado haujaanza"
+
+#: includes/vocab.php:13
+msgid "On hold"
+msgstr "Umesitishwa"
+
+#: includes/vocab.php:14
+msgid "Completed"
+msgstr "Umekamilika"
+
+#: includes/vocab.php:15
+msgid "Abandoned"
+msgstr "Umeachwa"
+
+#: includes/vocab.php:21
+msgid "Global (anyone can take part)"
+msgstr "Kimataifa (yeyote anaweza kushiriki)"
+
+#: includes/vocab.php:22
+msgid "Continental or multi-country"
+msgstr "Kibara au nchi kadhaa"
+
+#: includes/vocab.php:23
+msgid "National"
+msgstr "Kitaifa"
+
+#: includes/vocab.php:24
+msgid "Regional or provincial"
+msgstr "Kikanda au kimkoa"
+
+#: includes/vocab.php:25
+msgid "City or town"
+msgstr "Mji"
+
+#: includes/vocab.php:26
+msgid "Local (neighbourhood, village, site)"
+msgstr "Kienyeji (mtaa, kijiji, eneo)"
+
+#: includes/vocab.php:32
+msgid "Easy"
+msgstr "Rahisi"
+
+#: includes/vocab.php:33
+msgid "Medium"
+msgstr "Wastani"
+
+#: includes/vocab.php:34
+msgid "Hard"
+msgstr "Ngumu"
+
+#: includes/vocab.php:40
+msgid "Water"
+msgstr "Maji"
+
+#: includes/vocab.php:41
+msgid "Biodiversity and wildlife"
+msgstr "Bioanuwai na wanyamapori"
+
+#: includes/vocab.php:42
+msgid "Ecology and environment"
+msgstr "Ikolojia na mazingira"
+
+#: includes/vocab.php:43
+msgid "Agriculture and food"
+msgstr "Kilimo na chakula"
+
+#: includes/vocab.php:44
+msgid "Air quality"
+msgstr "Ubora wa hewa"
+
+#: includes/vocab.php:45
+msgid "Climate and weather"
+msgstr "Tabianchi na hali ya hewa"
+
+#: includes/vocab.php:46
+msgid "Waste and pollution"
+msgstr "Taka na uchafuzi"
+
+#: includes/vocab.php:47
+msgid "Oceans and coasts"
+msgstr "Bahari na pwani"
+
+#: includes/vocab.php:48
+msgid "Health"
+msgstr "Afya"
+
+#: includes/vocab.php:49
+msgid "Geography and mapping"
+msgstr "Jiografia na uchoraji ramani"
+
+#: includes/vocab.php:50
+msgid "Cities and transport"
+msgstr "Miji na usafiri"
+
+#: includes/vocab.php:51
+msgid "Energy"
+msgstr "Nishati"
+
+#: includes/vocab.php:52
+msgid "Astronomy and space"
+msgstr "Falaki na anga"
+
+#: includes/vocab.php:53
+msgid "Culture, history and language"
+msgstr "Utamaduni, historia na lugha"
+
+#: includes/vocab.php:54
+msgid "Society and economy"
+msgstr "Jamii na uchumi"
+
+#: includes/vocab.php:55
+msgid "Technology and computing"
+msgstr "Teknolojia na kompyuta"
+
+#: includes/vocab.php:56
+msgid "Education"
+msgstr "Elimu"
+
+#: includes/vocab.php:57 includes/vocab.php:75
+msgid "Other"
+msgstr "Nyingine"
+
+#: includes/vocab.php:63
+msgid "Observing and recording"
+msgstr "Kuangalia na kurekodi"
+
+#: includes/vocab.php:64
+msgid "Measuring"
+msgstr "Kupima"
+
+#: includes/vocab.php:65
+msgid "Collecting samples"
+msgstr "Kukusanya sampuli"
+
+#: includes/vocab.php:66
+msgid "Analysing samples"
+msgstr "Kuchambua sampuli"
+
+#: includes/vocab.php:67
+msgid "Taking photos or recordings"
+msgstr "Kupiga picha au kurekodi"
+
+#: includes/vocab.php:68
+msgid "Classifying or identifying"
+msgstr "Kuainisha au kutambua"
+
+#: includes/vocab.php:69
+msgid "Transcribing or annotating"
+msgstr "Kunakili au kuweka maelezo"
+
+#: includes/vocab.php:70
+msgid "Analysing data"
+msgstr "Kuchambua data"
+
+#: includes/vocab.php:71
+msgid "Mapping"
+msgstr "Kuchora ramani"
+
+#: includes/vocab.php:72
+msgid "Surveys and interviews"
+msgstr "Tafiti na mahojiano"
+
+#: includes/vocab.php:73
+msgid "Designing the project or solutions"
+msgstr "Kubuni mradi au suluhisho"
+
+#: includes/vocab.php:74
+msgid "Outreach and sharing results"
+msgstr "Uhamasishaji na kushiriki matokeo"
+
+#: includes/vocab.php:81
+msgid "No phone or computer needed"
+msgstr "Hakuna simu wala kompyuta inayohitajika"
+
+#: includes/vocab.php:82
+msgid "Basic phone (SMS, USSD or calls)"
+msgstr "Simu ya kawaida (SMS, USSD au simu)"
+
+#: includes/vocab.php:83
+msgid "Smartphone"
+msgstr "Simu janja"
+
+#: includes/vocab.php:84
+msgid "Computer"
+msgstr "Kompyuta"
+
+#: includes/vocab.php:85
+msgid "Works offline"
+msgstr "Inafanya kazi bila mtandao"
+
+#: includes/vocab.php:92
+msgid "Led from outside Africa"
+msgstr "Unaongozwa kutoka nje ya Afrika"
+
+#: includes/vocab.php:93
+msgid "Not known"
+msgstr "Haijulikani"
+
+#: includes/vocab.php:138
+msgid "Sign language"
+msgstr "Lugha ya alama"
