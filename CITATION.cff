@@ -4,7 +4,7 @@ title: "Africa Citizen Science Project Platform: a WordPress plugin for an open 
 version: 1.1.2
 date-released: 2026-12-01
 license: GPL-2.0-or-later
-repository-code: "https://github.com/[organisation]/csa-projects"
+repository-code: "https://github.com/citizenscienceafrica/csa-projects"
 url: "https://citizenscienceafrica.org/citizen-science-project-platform/"
 keywords: [citizen science, project directory, PPSR Core, Africa, multilingual, WordPress]
 authors:
